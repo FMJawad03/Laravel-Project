@@ -1,0 +1,32 @@
+
+        <svg xmlns="http://www.w3.org/2000/svg"
+             width="1200" height="350" viewBox="0 0 1200 350">
+
+            <rect width="1200" height="350"
+                  fill="#F1ECF5"/>
+
+            <circle cx="1030" cy="170" r="230"
+                    fill="#A995BD" opacity="0.35"/>
+
+            <circle cx="1050" cy="170" r="145"
+                    fill="#A995BD"/>
+
+            <text x="85" y="135"
+                  font-family="Georgia"
+                  font-size="48"
+                  font-weight="bold"
+                  fill="#354F6B">A BETTER WAY TO SHOP</text>
+
+            <text x="90" y="195"
+                  font-family="Georgia"
+                  font-size="25"
+                  fill="#526D89">Enjoy Shopping with CARTIVA</text>
+
+            <text x="90" y="275"
+                  font-family="Georgia"
+                  font-size="20"
+                  fill="#526D89">
+                CARTIVA
+            </text>
+
+        </svg>

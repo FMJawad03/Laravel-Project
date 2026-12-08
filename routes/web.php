@@ -6,8 +6,6 @@ use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ProductCatalogController;
 use App\Http\Controllers\CatalogActionController;
-use Illuminate\Support\Facades\Artisan;
-use Illuminate\Filesystem\Filesystem;
 
 Route::get('/login', [LoginController::class, 'showLogin'])
     ->name('login');
@@ -28,15 +26,3 @@ Route::post('/cart/add', [CatalogActionController::class, 'addToCart'])
 
 Route::post('/wishlist/toggle', [CatalogActionController::class, 'toggleWishlist'])
     ->name('wishlist.toggle');
-
-Route::get('/setup-storage-link', function () {
-    Artisan::call('storage:link');
-    return nl2br(Artisan::output());
-});
-
-Route::get('/fix-storage-link', function () {
-    $link = public_path('storage');
-    (new Filesystem())->delete($link);
-    Artisan::call('storage:link');
-    return nl2br(Artisan::output());
-});
