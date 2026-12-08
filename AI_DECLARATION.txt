@@ -1,0 +1,100 @@
+============================================================
+           AI USAGE DECLARATION
+============================================================
+
+Name: Fuad Mohammed Jawad
+Student ID: 23201555
+Project: CARTIVA - An E-Commerce Website
+Date: 07/12/2026
+
+------------------------------------------------------------
+1. AI TOOLS USED (check all that apply)
+------------------------------------------------------------
+[ ] None
+[✓] ChatGPT
+[ ] GitHub Copilot
+[✓] Google Gemini
+[ ] Claude
+[ ] Cursor
+[ ] Other: ________________
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE (check all that apply)
+------------------------------------------------------------
+[✓] Learning/understanding concepts
+[ ] Debugging my code
+[✓] Generating code snippets
+[✓] Writing text content
+[ ] Design/styling ideas
+[ ] Image generation
+[ ] Other: ________________
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+I used ChatGPT and Google Gemini to support my learning and workflow while building
+the CARTIVA e-commerce website. Specifically, ChatGPT was used to understand core 
+Laravel concepts, choose the store name and generate sample product and category 
+names. It also helped me draft text for the "About Us" section and generate SVG codes
+for the homepage banners, some icons and placeholder product images. Finally, I used 
+Gemini for step-by-step guidance on uploading my first Laravel project to GitHub and
+deploying it to a free hosting platform.
+
+Prompts:
+
+1. What is Laravel? How does a Laravel file structure look like? Suggest me a good playlist
+   for Laravel Learning
+2. Explain how Laravel's MVC (Model-View-Controller) architecture works using a simple
+   e-commerce store as an example
+3. Explain Laravel database migrations and Eloquent relationships—specifically how a 
+   Category model connects to multiple Products
+4. How does CSRF protection (@csrf) work in Laravel forms?
+5. Suggest me some product, category and brand names for a general online e-commerce store
+6. Write me some SVG codes for visibility icon which is used in password fields. I also need a
+   visibility-off icon so that I can toggle them in the password field.
+7. Write me SVG code for an Instagram icon.
+8. How can I store dummy values in my MySQL db so that I can test my website?
+9. Write a short professional 'About Us' section for CARTIVA, an online shopping platform
+   focused on quality products and simple browsing.
+10. Write inline SVG code for a e-commerce homepage hero banner for CARTIVA with a modern
+    gradient background and placeholder text.
+11. Generate inline SVG placeholder graphics for product cards. There will be a Square background
+    and inside it will be another square. In that square there will be these texts: "CARTIVA", 
+    "Product Name" (underneath it, name will be resolved from db).
+12. Generate inline SVG code for a Cart Icon, an Add to Cart icon (Cart icon with plus), A profile
+    icon and a Love icon (used for wishlist).
+13. How to push a Laravel project to GitHub? Give me step by step instruction. I have already
+    created the repo. So only Git commands to push to GitHub is needed. Also, explain .gitignore
+    and how to configure it for my project.
+14. What are the best free hosting platforms that support PHP and MySQL for deploying a Laravel
+    e-commerce project. It is unfinished, so is it possible to update the previous code
+    after hosting when I am finished?
+15. How to host a Laravel website on Wasmer? I am using MySQL as my DB and also pushed my code to
+    GitHub.
+
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+List specific files/sections where AI helped significantly:
+
+File: _______index.blade.php, home.blade.php, login.blade.php__________ 
+Section: Inline SVG graphics, icons and homepage banners.
+
+File: ______home.blade.php___________ 
+Section: Brand description and store overview text for the About Us section.
+
+File: Database seeder/setup script for dummy products (not included in repository)
+Section: _____Inline SVG product placeholders for dummy products.
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+I declare that:
+- This disclosure is complete and accurate
+- I understand all code in my submission
+- I can explain and modify my work if asked
+- I take full responsibility for my submission
+
+Signature: _________Fuad Mohammed Jawad______________
+Date: ____________07/12/2026_______________
